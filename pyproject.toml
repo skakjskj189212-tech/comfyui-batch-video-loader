@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-batch-video-loader"
+version = "2.0.0"
+description = "Load numbered videos from a folder for batch workflows. Supports skip-missing mode for sequences with gaps."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/skakjskj189212-tech/comfyui-batch-video-loader"
+
+[tool.comfy]
+PublisherId = "skakjskj189212-tech"
+DisplayName = "Batch Video Loader"
+Icon = "📂"
